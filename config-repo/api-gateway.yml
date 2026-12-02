@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          discovery:
+            locator:
+              enabled: false
+          routes:
+            - id: user-service
+              uri: lb://USER-SERVICE
+              predicates:
+                - Path=/api/users/**
+            - id: schedule-service
+              uri: lb://SCHEDULE-SERVICE
+              predicates:
+                - Path=/api/schedules/**
+            - id: schedule-service-roadmap
+              uri: lb://SCHEDULE-SERVICE
+              predicates:
+                - Path=/api/schedule/**
+            - id: queue-service
+              uri: lb://QUEUE-SERVICE
+              predicates:
+                - Path=/api/queue/**
+            - id: analytics-service
+              uri: lb://ANALYTICS-SERVICE
+              predicates:
+                - Path=/api/analytics/**
+
+info:
+  app:
+    name: API Gateway
+    description: Единая точка входа MPT NEXUS

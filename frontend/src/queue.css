@@ -1,0 +1,5 @@
+.new-queue{border-top:1px solid var(--line);margin-top:20px;padding-top:15px}
+.new-queue summary{list-style:none;display:flex;align-items:center;gap:8px;color:#6c60a8;font-size:11px;font-weight:800;cursor:pointer}
+.new-queue summary::-webkit-details-marker{display:none}
+.new-queue[open] summary{margin-bottom:13px}
+.new-queue .create-queue{border:0;margin:0;padding:0}

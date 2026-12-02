@@ -1,0 +1,7 @@
+server:
+  port: 8084
+info:
+  app:
+    name: Analytics Service
+    description: Агрегированная аналитика MPT NEXUS
+

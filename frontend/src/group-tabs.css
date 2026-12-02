@@ -1,0 +1,5 @@
+.group-tabs{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 17px;padding:11px 14px;border:1px solid rgba(218,212,255,.17);border-radius:15px;background:rgba(12,16,36,.59);backdrop-filter:blur(20px)}
+.group-tabs span{font-size:11px;color:#adb0c7;font-weight:700;margin-right:8px}
+.group-tabs button{border:1px solid rgba(188,180,237,.19);border-radius:9px;background:rgba(91,91,144,.15);color:#c3bfd9;padding:6px 11px;font-size:11px;font-weight:800;transition:background .25s,border-color .25s,transform .25s,box-shadow .25s}
+.group-tabs button:hover{transform:translateY(-2px);border-color:rgba(195,176,255,.48)}
+.group-tabs button.active{color:#fff;background:rgba(152,126,243,.33);border-color:rgba(210,189,255,.52);box-shadow:0 0 20px rgba(145,114,237,.15)}
